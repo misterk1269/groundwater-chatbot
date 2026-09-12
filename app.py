@@ -2,6 +2,8 @@ from fastapi import FastAPI
 from pydantic import BaseModel
 from chatbot import chatbot_api
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 class Query(BaseModel):
